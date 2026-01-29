@@ -1,0 +1,50 @@
+
+Ship Combat
+	ship effects from unit payload
+	Remember orbital remaining
+	orbital strikes in ground mode
+	different sprite for ship projectiles
+	landed ship sprite matches sprite in ship combat
+	launch from landed ship only takes units with the appropriate capacity
+	more enemy ship types
+
+Polish
+	travel mode in phase 2 instead of 1
+	story mode
+		start and end story
+		story for minor events
+	Can't build emplacements when too near an existing emplacement?
+	building cities takes time?
+		Use the "loyalty" as a placeholder for this. (already implemented?)
+		loyalty as multiplier for production and heal speed
+	build other emplacement types?
+	polish boss combat
+
+Add more unit AI
+	spread out
+	away from player
+	distance from enemies
+	heal at emplacement when damaged
+	Units build pickups in strategy mode (limited number?)
+	get pickups (limit to number?)
+	player stores pickups and apply to picked up units
+	units have a chance of dropping pickups on death
+	player stats carry over between levels (store in GM?)
+
+Spruce up the overworld
+	Add Jupiter (and boss)
+	Add Saturn (and boss)
+	procgen moon encounters (non-persistent)
+
+Balance
+	Player is too powerful? (maybe not?)
+	balance pickup drop rate
+	balance pickup power
+	balance idle times
+		especially for the player character
+		based on game phase?
+		based on hp? (re-prioritize)
+
+Auto-play
+	Get the player character to play the whole game by itself?
+	NG+?

@@ -1,0 +1,14 @@
+Character controls:
+Click-to-move + action and interaction for tablet/mobile users
+gamepad + controller support
+
+UI elements:
+faction color image_blend for planets to indicate faction control (convert all planets to Red Planets! Game Jam Theming!)
+spaceship spawns on "launch"
+	Don't forget to add a "next location" to all rooms
+text overlay system for the victory/failure/lore screens.
+	Add "story mode" object to the main menu
+
+Effects
+Custom particle effects (using the default "fireworks" right now) for damage, shooting, etc.
+room transition animations (screen fade?)
