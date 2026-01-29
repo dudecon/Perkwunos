@@ -1,3 +1,5 @@
-# ItsBased game jam early 2025 repository
+# Perkwunos gamedev
 
-Theme is "The Red Planet"
+Originally for the ItsBased game jam early 2025
+Project lifted and transferred.
+
